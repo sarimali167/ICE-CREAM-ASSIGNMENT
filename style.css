@@ -1,0 +1,1033 @@
+@import url("https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@400..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Titan+One&display=swap");
+
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.parent1 {
+  background-color: #ffb8ca;
+  height: 980px;
+  width: 100%;
+
+}
+
+.top_bar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 30px 0;
+}
+
+.image_one img {
+  height: 90px;
+}
+.navbar {
+  z-index: 1;
+}
+
+.navbar ul {
+  font-family: sans-serif;
+  font-weight: 600;
+  color: #f2f2f2;
+  font-size: 40px;
+  display: flex;
+  list-style: none;
+  gap: 60px;
+}
+
+.home {
+  color: #d41443;
+}
+
+.btn button {
+  font-family: sans-serif;
+  padding: 20px;
+  padding-left: 70px;
+  padding-right: 70px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #d41443;
+  border: none;
+  border-radius: 50px;
+}
+
+.main {
+  color: #f2f2f2;
+  font-size: 45px;
+  font-family: "Titan One", sans-serif;
+  font-style: normal;
+  margin-top: 100px;
+  margin-left: 150px;
+}
+
+.main h1 {
+  font-weight: 200;
+}
+
+.color {
+  color: #d41443;
+}
+
+.button1 {
+  border: none;
+  margin-top: 50px;
+cursor: cell;
+  border-radius: 50px;
+  font-weight: 600;
+  padding: 10px;
+  padding-left: 30px;
+  padding-right: 30px;
+  font-size: 20px;
+  color: #f2f2f2;
+  background-color: #d41443;
+}
+
+#btn2 {
+  border: none;
+  cursor: pointer;
+  border-radius: 50px;
+  font-weight: 600;
+  padding: 10px;
+  padding-left: 30px;
+  padding-right: 30px;
+  font-size: 20px;
+  color: #d41443;
+  background-color: #f2f2f2;
+}
+
+.ice-container {
+  position: relative;
+}
+
+.ice-cream {
+  position: absolute;
+  background: #ffa5ba;
+  width: 738px;
+  height: 800px;
+  top: -512px;
+  left: 960px;
+  border-radius: 100%;
+}
+
+.ice-cream img {
+  position: absolute;
+  width: 430px;
+  height: 800px;
+  left: 150px;
+  top: 28px;
+}
+
+.main2 {
+  display: flex;
+}
+
+.main2 img {
+  margin-left: 120px;
+  height: 340px;
+  width: 300px;
+}
+
+.main2 p {
+  margin-top: 190px;
+  font-size: 30px;
+  color: #ffffff;
+}
+
+.arrow img {
+  cursor: pointer;
+  height: 50px;
+  margin-left: 550px;
+  margin-top: -90px;
+}
+
+.card-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 60px 0 100px;
+}
+
+.card-head h1 {
+  text-align: center;
+  font-family: Titan One;
+  font-size: 78px;
+  font-weight: 400;
+  line-height: 106px;
+  color: #d41443;
+}
+
+.cards {
+  position: relative;
+  justify-content: center;
+  text-align: center;
+  margin-top: 400px;
+  display: flex;
+  padding: 5px;
+  gap: 50px;
+}
+
+.pink {
+  background-color: #ffb8ca;
+}
+.brown {
+  background-color: #f0d1a5;
+}
+.green {
+  background-color: #c2e297;
+}
+
+.card1 {
+  width: 500px;
+  height: 700px;
+  border-radius: 30px;
+  color: #f2f2f2;
+  font-family: "Titan One";
+  font-style: normal;
+  font-weight: 50;
+  font-size: 26px;
+  text-align: center;
+}
+
+.card-img1 img {
+  position: absolute;
+  top: -450px;
+  left: 20px;
+  height: 600px;
+}
+.card-img2 img {
+  position: absolute;
+  top: -450px;
+  left: 611px;
+  height: 600px;
+}
+.card-img3 img {
+  position: absolute;
+  top: -450px;
+  left: 1205px;
+  height: 600px;
+}
+
+.card1 h1 {
+  font-size: 70px;
+  font-weight: 300;
+  margin-top: 200px;
+}
+
+.card1 p {
+  margin-top: 40px;
+}
+
+.img img {
+  margin-top: 50px;
+  height: 50px;
+}
+
+.detail {
+  margin-top: 250px;
+  background-color: #fff5f6;
+}
+
+.detail h1 {
+  margin-top: 30px;
+  font-family: "Titan One";
+  font-weight: 300;
+  font-size: 100px;
+  color: #ffb8ca;
+  text-align: center;
+}
+
+.detail p {
+  font-family: "Titan One";
+  font-weight: 300;
+  font-size: 40px;
+  color: #d41443;
+  text-align: center;
+}
+
+.cow-img {
+  display: flex;
+}
+
+.cow-img img {
+  height: 800px;
+  margin-left: 220px;
+  margin-top: 80px;
+}
+
+.cow-img p {
+  line-height: 40px;
+  margin-top: 200px;
+  margin-left: 40px;
+  color: black;
+  width: 600px;
+  font-size: 25px;
+  font-family: sans-serif;
+}
+
+.cow-img h1 {
+  margin-top: 640px;
+  margin-left: -830px;
+  color: #d41443;
+  font-weight: 700;
+  width: 600px;
+  font-size: 30px;
+  font-family: sans-serif;
+}
+
+.png {
+  gap: 200px;
+  background-color: #fff5f6;
+  display: flex;
+  justify-content: center;
+}
+
+.text img {
+  margin-top: 100px;
+  height: 100px;
+}
+
+.text h1 {
+  color: #d41443;
+  font-size: 80px;
+  font-family: "Titan One";
+}
+
+.text p {
+  margin-top: 30px;
+  font-size: 30px;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  width: 300px;
+  line-height: 40px;
+}
+
+.bigimg {
+  background-color: #fff5f6;
+  height: 330px;
+}
+
+.bigimg img {
+  cursor: pointer;
+  margin-top: 150px;
+  margin-left: -165px;
+  height: 700px;
+}
+
+.bigimg :hover {
+  transform: scale(1.05);
+  transition: 0.2s ease-in-out;
+}
+
+.card-text {
+  background: #fff5f6;
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 900px;
+}
+
+.card-text :hover {
+  transform: scale(1.05);
+  transition: 0.2s ease-in-out;
+}
+.family{
+     font-family: "Alan Sans", sans-serif;
+}
+.cardd1 {
+  cursor: pointer;
+  top: -95px;
+  position: relative;
+  width: 400px;
+  border-radius: 30px;
+  box-shadow: #0000003d 0 3px 8px;
+  background: #ffffff;
+  height: 700px;
+}
+
+.cardd1 button {
+  border: none;
+  margin-left: 30px;
+  margin-top: 40px;
+  padding: 16px 140px;
+  text-align: left;
+  font-size: 30px;
+  cursor: pointer;
+  letter-spacing: 1px;
+  background: #f0dbaf;
+  border-radius: 20px;
+  color: #fff;
+  font-weight: 600;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.cardd1 p {
+  font-weight: 700;
+  font-size: 25px;
+}
+
+.cardd1 h1,
+h2,
+p {
+  margin-left: 20px;
+}
+
+.cardd2 {
+  height: 800px;
+  top: -95px;
+  position: relative;
+  width: 400px;
+  border-radius: 30px;
+  box-shadow: #0000003d 0 3px 8px;
+  background: #ffffff;
+  height: 700px;
+}
+
+.cardd2 button {
+  border: none;
+  margin-left: 22px;
+  margin-top: 40px;
+  padding: 16px 100px;
+  text-align: left;
+  font-size: 25px;
+  background: rgb(197, 232, 152);
+  border-radius: 20px;
+  color: #fff;
+  font-weight: 600;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.cardd2 p {
+  font-weight: 700;
+  font-size: 25px;
+}
+
+.cardd2 h1,
+h2,
+p {
+  margin-left: 20px;
+}
+
+.cardd3 {
+  height: 800px;
+  top: -95px;
+  position: relative;
+  width: 400px;
+  border-radius: 30px;
+  box-shadow: #0000003d 0 3px 8px;
+  background: #ffffff;
+  height: 700px;
+}
+
+.cardd3 button {
+  border: none;
+  margin-left: 18px;
+  margin-top: 40px;
+  padding: 16px 140px;
+  text-align: left;
+  font-size: 30px;
+  cursor: pointer;
+  letter-spacing: 1px;
+  background: #f0dbaf;
+  border-radius: 20px;
+  color: #fff;
+  font-weight: 600;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.cardd3 p {
+  font-weight: 700;
+  font-size: 25px;
+}
+
+.cardd3 h1,
+h2,
+p {
+  margin-left: 20px;
+}
+
+.button2 {
+  background-color: #fff5f6;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  gap: 50px;
+}
+
+.Btnn1 button {
+  padding: 10px 20px;
+  font-size: 36px;
+  font-weight: 500;
+  font-family: DM Sans;
+  border-radius: 20px;
+  border: none;
+}
+
+.contact {
+  background-color: #fff5f6;
+  height: 800px;
+  display: flex;
+}
+
+.iconss {
+  margin-top: 200px;
+}
+
+.iconss h1 {
+  color: #ffb8ca;
+  font-size: 40px;
+  margin-left: 280px;
+  margin-top: 30px;
+  font-family: "Titan One";
+  font-weight: 300;
+}
+
+.head p {
+  font-size: 80px;
+  color: #d41443;
+  margin-left: 280px;
+  margin-top: 30px;
+  font-family: "Titan One";
+  font-weight: 300;
+}
+
+i.fa-github {
+  font-size: 50px;
+  color: #d41443;
+  position: relative;
+  margin-left: 80px;
+  top: -160px;
+  left: 890px;
+}
+i.fa-twitter {
+  font-size: 50px;
+  color: #d41443;
+  position: relative;
+  margin-left: 80px;
+  top: -160px;
+  left: 890px;
+}
+i.fa-facebook {
+  cursor: pointer;
+  font-size: 50px;
+  color: #d41443;
+  position: relative;
+  margin-left: 80px;
+  top: -160px;
+  left: 890px;
+}
+
+.icon p  {
+  margin-left: 1137px;
+  margin-top: -50px;
+   font-size: 40px;
+  color: #d41443;
+}
+.icon div {
+  margin-left: 910px;
+margin-top: -100px;
+   font-size: 45px;   
+   color: black;
+   font-family: "Alan Sans", sans-serif;
+
+}
+.footer {
+
+  color: rgb(80, 75, 75);
+  font-size: 30px;
+  text-align: center;
+  padding: 20px 0px;
+}
+
+
+@media screen and (max-width: 425px) {
+  .parent1 {
+    background-color: #ffb8ca;
+    height: 425px;
+  }
+
+  .image_one img {
+    margin-top: -20px;
+  width: 70px;
+  height: 40px;
+  }
+
+  .navbar ul {
+ font-size: 10px;
+ top: -9px;
+  font-weight: 300;
+    padding: 5px;
+
+  }
+
+  .btn button {
+    position: relative;
+    top: -9px;
+    font-family: sans-serif;
+    padding: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    font-size: 10px;
+    font-weight: 300;
+    color: #d41443;
+    border: none;
+    border-radius: 30px;
+  }
+
+  .main {
+    color: #f2f2f2;
+    font-size: 15px;
+    font-weight: 100;
+    font-family: "Titan One", sans-serif;
+    font-style: normal;
+    margin-top: -17px;
+    margin-left: 5px;
+  }
+
+.button1 {
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+    border-radius: 20px;
+    font-weight: 300;
+    padding: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 11px;
+    color: #f2f2f2;
+    background-color: #d41443;
+  }
+
+  #btn2 {
+    border: none;
+    margin-top: 20px;
+ 
+    border-radius: 20px;
+    font-weight: 300;
+    padding: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 11px;
+    background-color: #f2f2f2;
+    color: #d41443;
+  }
+
+  .ice-cream {
+    position: relative;
+    background: #ffa5ba;
+    width: 166px;
+    height: 213px;
+    top: -127px;
+    left: 245px;
+    border-radius: 100%;
+  }
+
+  .ice-cream img {
+    position: relative;
+    width: 138px;
+    height: 230px;
+    left: 20px;
+    top: 12px;
+  }
+
+  .main2 img {
+    position: relative;
+    left: -110px;
+    top: -176px;
+    height: 115px;
+    width: 150px;
+  }
+
+  .main2 p {
+    margin-left: -125px;
+    margin-top: -110px;
+    font-size: 10px;
+    color: #ffffff;
+  }
+
+  .arrow img {
+    position: relative;
+    cursor: pointer;
+    height: 19px;
+    margin-left: 132px;
+    top: -194px;
+  }
+
+  .card-head h1 {
+    text-align: center;
+    font-family: Titan One;
+    font-size: 31px;
+    font-weight: 200;
+    line-height: 29px;
+    letter-spacing: 0.02em;
+    color: #d41443;
+  }
+
+  .cards {
+    flex-direction: column;
+  }
+
+  .pink {
+    background-color: #ffb8ca;
+  }
+  .brown {
+    background-color: #f0d1a5;
+  }
+  .green {
+    background-color: #c2e297;
+  }
+
+  .card1 {
+    position: relative;
+    top: -487px;
+    left: 22px;
+    width: 254px;
+    height: 402px;
+    border-radius: 20px;
+    color: #f2f2f2;
+    font-family: "Titan One";
+    font-style: normal;
+    font-size: 13px;
+    text-align: center;
+  }
+
+  .card1 h1 {
+    font-size: 30px;
+    margin-top: 120px;
+  }
+
+  .card-img1 img {
+    z-index: 1;
+    position: relative;
+    top: -365px;
+    left: 5px;
+    height: 300px;
+  }
+  .card-img2 img {
+    z-index: 1;
+    position: relative;
+    top: -365px;
+    left: 5px;
+    height: 300px;
+  }
+  .card-img3 img {
+    z-index: 1;
+    position: relative;
+    top: -365px;
+    left: 5px;
+    height: 300px;
+  }
+
+  .img img {
+    cursor: pointer;
+    margin-top: 7px;
+    height: 20px;
+  }
+
+  .detail {
+    margin-top: -460px;
+    background-color: #fff5f6;
+  }
+
+  .detail h1 {
+    margin-top: 10px;
+    font-family: "Titan One";
+    font-weight: 100;
+    font-size: 40px;
+    color: #ffb8ca;
+    text-align: center;
+  }
+
+  .detail p {
+    font-family: "Titan One";
+    font-weight: 100;
+    font-size: 20px;
+    color: #d41443;
+    text-align: center;
+  }
+
+  .cow-img {
+    flex-direction: column;
+  }
+
+  .cow-img img {
+    height: 340px;
+    margin-left: -40px;
+    margin-top: 40px;
+  }
+
+  .cow-img p {
+    line-height: 20px;
+    margin-top: 10px;
+    text-align: center;
+    color: black;
+    width: 200px;
+    font-size: 15px;
+    font-family: sans-serif;
+  }
+
+  .cow-img h1 {
+    margin-top: 20px;
+    margin-left: -150px;
+    text-align: center;
+    color: #d41443;
+    font-weight: 700;
+    width: 600px;
+    font-size: 20px;
+    font-family: sans-serif;
+  }
+
+  .png {
+    height: auto;
+    background-color: #fff5f6;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .text img {
+    margin-left: 50px;
+  }
+
+  .text h1 {
+    color: #d41443;
+    font-size: 50px;
+    margin-left: 50px;
+    font-family: "Titan One";
+  }
+
+  .text p {
+    margin-top: 30px;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+    width: 200px;
+    line-height: 20px;
+  }
+
+  .bigimg {
+    background-color: #fff5f6;
+    height: 430px;
+  }
+
+  .bigimg img {
+    cursor: pointer;
+    margin-top: 312px;
+    margin-left: -33px;
+    height: 130px;
+  }
+
+  .card-text {
+    background: #fff5f6;
+    flex-direction: column;
+    gap: 100px;
+    margin-top: 200px;
+  }
+
+  .cardd1 {
+    cursor: pointer;
+    top: -95px;
+    position: relative;
+    width: 269px;
+    border-radius: 30px;
+    box-shadow: #0000003d 0 3px 8px;
+    background: #ffffff;
+    margin-left: 25px;
+    height: 600px;
+  }
+
+    .cardd1 button {
+        border: none;
+        margin-left: 56px;
+        margin-top: 40px;
+        padding: 8px 59px;
+        font-size: 20px;
+        letter-spacing: 1px;
+        background: #f0dbaf;
+        border-radius: 20px;
+        color: #fff;
+        font-weight: 400;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+  .cardd1 p {
+    font-weight: 700;
+    font-size: 15px;
+  }
+
+  .cardd1 h1,
+  h2,
+  p {
+    font-size: 20px;
+    margin-left: 20px;
+  }
+
+  .cardd2 {
+    cursor: pointer;
+    top: -95px;
+    position: relative;
+    width: 269px;
+    border-radius: 30px;
+    box-shadow: #0000003d 0 3px 8px;
+    background: #ffffff;
+    margin-left: 25px;
+    height: 600px;
+  }
+
+    .cardd2 button {
+        border: none;
+        margin-left: 56px;
+        margin-top: 40px;
+        padding: 8px 59px;
+        font-size: 20px;
+        letter-spacing: 1px;
+        background: #f0dbaf;
+        border-radius: 20px;
+        color: #fff;
+        font-weight: 400;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+  .cardd2 p {
+    font-weight: 700;
+    font-size: 15px;
+  }
+
+  .cardd2 h1,
+  h2,
+  p {
+    font-size: 20px;
+    margin-left: 20px;
+  }
+
+  .cardd3 {
+    cursor: pointer;
+    top: -95px;
+    position: relative;
+    width: 269px;
+    border-radius: 30px;
+    box-shadow: #0000003d 0 3px 8px;
+    background: #ffffff;
+    margin-left: 25px;
+    height: 600px;
+  }
+
+      .cardd3 button {
+        border: none;
+        margin-left: 56px;
+        margin-top: 40px;
+        padding: 8px 59px;
+        font-size: 20px;
+        letter-spacing: 1px;
+        background: #f0dbaf;
+        border-radius: 20px;
+        color: #fff;
+        font-weight: 400;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+  .cardd3 p {
+    font-weight: 700;
+    font-size: 15px;
+  }
+
+  .cardd3 h1,
+  h2,
+  p {
+    font-size: 20px;
+    margin-left: 20px;
+  }
+
+  .button2 {
+    background-color: #fff5f6;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .Btnn1 button {
+    cursor: pointer;
+    padding: 5px 10px;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: DM Sans;
+    letter-spacing: 1px;
+    border-radius: 20px;
+    border: none;
+  }
+
+  .contact {
+    background-color: #fff5f6;
+    height: 400px;
+    flex-direction: column;
+  }
+
+  .iconss {
+    margin-top: 20px;
+  }
+
+  .iconss h1 {
+    color: #ffb8ca;
+    font-size: 17px;
+    margin-left: 40px;
+    margin-top: 20px;
+    font-family: "Titan One";
+    font-weight: 300;
+  }
+
+  .head p {
+    color: #d41443;
+    font-size: 38px;
+    margin-left: 24px;
+    margin-top: 6px;
+    font-family: "Titan One";
+    font-weight: 100;
+  }
+
+  i.fa-github {
+    align-items: center;
+    cursor: pointer;
+    font-size: 40px;
+    color: #d41443;
+    position: relative;
+    margin-left: 80px;
+    top: 15px;
+    left: -40px;
+  }
+
+  i.fa-twitter {
+    align-items: center;
+    cursor: pointer;
+    font-size: 40px;
+    color: #d41443;
+    position: relative;
+    margin-left: 3px;
+    top: 15px;
+    left: 10px;
+  }
+
+  i.fa-facebook {
+    align-items: center;
+    cursor: pointer;
+    font-size: 40px;
+    color: #d41443;
+    position: relative;
+    margin-left: 3px;
+    top: 15px;
+    left: 50px;
+  }
+
+  .icon p {
+    margin-left: 14px;
+    margin-top: 54px;
+    font-size: 18px;
+    color: #d41443;
+  }
+
+  .footer p{
+  background-color: black;
+  color: white;
+  font-size: 10px;
+  text-align: center;
+
+}
+}
